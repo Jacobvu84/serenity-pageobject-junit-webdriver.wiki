@@ -1,6 +1,16 @@
 **Hỏi: Học phí cho khoá học là bao nhiêu ?**
 > 299 USD 
 
+**Hỏi: Có yêu cầu đầu vào cho khoá học không ?**
+> Có. Bạn nên có kinh nghiệm về programming. Đặc biệt là với java.
+> Nếu không có cơ bản về programming nhưng muốn quyết tâm theo đuổi thì cần trao đổi với giáo viên để được tư vấn cái mà bạn nên bắt đầu và mục đích của bạn khi tham gia khoá học là gì. Giáo viên sẽ cho bạn lời khuyên trước khi bạn quyết định có tham gia khoá học với nền tảng từ mặt đất hay không?
+
+**Hỏi: Khoá học này phù hợp nhất với đối tượng nào?**
+> Cần 1 năm kinh nghiệm hoặc đã từng tham gia các dự án auto hoặc tham gia các khoá học basic hiểu về Selenium WebDriver. Về cơ bản đã biết code những api đơn giản.
+
+> Phù hợp nhất với các bạn đang tìm kiếm một mô hình framework mà cung cấp cho các bạn các viết code nhẹ nhàng, dễ hiểu, dễ maintain code. Khi các bạn vẫn đang loay hoay với việc tự code một framework mà khó mở rộng nó thì đây là một lựa chọn tuyệt vời.
+
+
 **Hỏi: Khoá học sẽ diễn ra trong bao lâu?**
 > Khoá học diễn ra không kết thúc. Cho tới khi nào bạn thành thạo với các tiêu chuẩn tối thiểu để làm việc. Bạn sẽ vẫn được giữ lại trong lớp để update các thông tin mới về chương trình học.
 
@@ -17,5 +27,3 @@
 > Đối với chương trình học, các vấn đề thực hành dựa trên nội dung video hoặc tự nghiên cứu. Thầy sẽ có trách nhiệm giải quyết triệt để. Đối với dự án sẽ dựa trên issue mà học sinh đưa ra để tư vấn.
 
 > Thầy không trực tiếp tham gia "support" theo kiểu làm hộ. Tuỳ vào tình hình mỗi học viên có thể được support kiểu này không quá 1h mỗi tuần. Nếu nhiều hơn sẽ tính phí dịch vụ với giá 500K/h 
-
-Hỏi: 
