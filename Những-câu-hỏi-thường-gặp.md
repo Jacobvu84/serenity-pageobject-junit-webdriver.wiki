@@ -1,6 +1,9 @@
 **Hỏi: Học phí cho khoá học là bao nhiêu ?**
 > 299 USD 
 
+**Hỏi: Sau khi đóng tiền, Tôi có cơ hội được hoàn trả học phí không ?**
+> Có cơ hội nhận lại sau 2 tuần tham gia học vì bất cứ lý do gì ?
+
 **Hỏi: Có yêu cầu đầu vào cho khoá học không ?**
 > Có. Bạn nên có kinh nghiệm về programming. Đặc biệt là với java.
 
@@ -32,10 +35,18 @@
 **Hỏi: Học online thì học như thế nào và khi nào bắt đầu ?**
 > Ngay sau khi học viên đóng học phí có thể bắt đầu ngay. Học viên sẽ được cung cấp video hướng dẫn từ A - Z. Sau đó trao đổi lại với thầy hoặc nhóm học trên room. Nếu sau khi trao đổi vẫn không giải quyết được vấn đề, thầy sẽ remote vào máy tính để phân tích nguyên nhân và đưa bài học cho học viên.
 
+> Các video sẽ được gửi tuần tự: Sau 2 tuần, học viên sẽ được truy cập toàn bộ video trong khoá học.
+
+> Số lượng các video sẽ tăng theo thời gian để update theo tính năng của công cụ.
+
 **Hỏi: Có support dự án thực tế không ?**
 > Đối với chương trình học, các vấn đề thực hành dựa trên nội dung video hoặc tự nghiên cứu. Thầy sẽ có trách nhiệm giải quyết triệt để. Đối với dự án sẽ dựa trên issue mà học sinh đưa ra để tư vấn.
 
 > Thầy không trực tiếp tham gia "support" theo kiểu làm hộ. Tuỳ vào tình hình mỗi học viên có thể được support kiểu này không quá 1h mỗi tuần. Nếu nhiều hơn sẽ tính phí dịch vụ với giá 500K/h 
+
+**Hỏi: Công ty đang có chiến lược triển khai auto. Thầy có training on job không ?**
+> Có. Vừa dạy vừa làm ngày trên dự án thực tế của công ty. Với mức học phí mỗi tháng bằng lương của học viên. Tối thiểu 2 tháng.
+
 
 **Hỏi: Làm sao nộp học phí?**
 ```
