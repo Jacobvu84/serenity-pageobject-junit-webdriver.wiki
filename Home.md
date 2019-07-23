@@ -14,7 +14,7 @@
 > Tuỳ theo tình hình, học phí chỉ có tăng chứ không có giảm. Học phí đã từng điều chỉnh một lần từ 245 USD lên 299 USD. Trước khi tăng sẽ có thông báo trước một tháng trên [fan page](https://www.facebook.com/selenium.vietnam) 
 
 **Hỏi: Học phí có phải quá đắt không?**
-> Đắt nó sắt ra miếng. Tối bán ko phải riêng kiến thức về khoá học Webdriver mà rất nhiều thứ khác trong 10 năm kinh nghiệm đi làm của tôi. 
+> Đắt nó sắt ra miếng. Ko phải riêng kiến thức về khoá học Webdriver mà rất nhiều thứ khác trong 10 năm kinh nghiệm đi làm được chia sẻ cho các bạn học viên. 
 
 > Giáo trình và công cụ cũng đươc mua lại từ các chuyên gia nước ngoài với giá gấp 6, 7 lần học phí của một học viên. Bạn có thể mua trực tiếp khoá học tại đây http://serenitydojo.teachable.com/ nhưng nó sẽ hoàn toàn bằng English và không có chuyện bạn trao đổi trực tiếp với owner của nó như cách mà bạn tương tác với tôi trong khoá học. Bạn chỉ được xem như xem trên youtube. Gần như các video không được thiết kế cho người bắt đầu.
 
