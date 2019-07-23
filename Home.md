@@ -8,6 +8,19 @@
 **Hỏi: Sau khi đóng tiền, Tôi có cơ hội được hoàn trả học phí không ?**
 > Có cơ hội nhận lại sau 2 tuần tham gia học vì bất cứ lý do gì ?
 
+**Hỏi: Có chương trình khuyến mãi hay giảm giá không ?**
+> Chắc chắn không? Để đảm bảo sự công bằng với các thành viên đã đăng ký học trước đây nên sẽ không có bất cứ sự giảm giá hay khuyến mại nào.
+
+**Hỏi: Học phí có phải quá đắt không?**
+> Đắt nó sắt ra miếng. Tối bán ko phải riêng kiến thức về khoá học Webdriver mà rất nhiều thứ khác trong 10 năm kinh nghiệm đi làm của tôi. 
+
+> Giáo trình và công cụ cũng đươc mua lại từ các chuyên gia nước ngoài với giá gấp 6, 7 lần học phí của một học viên. Bạn có thể mua trực tiếp khoá học tại đây http://serenitydojo.teachable.com/ nhưng nó sẽ hoàn toàn bằng English và không có chuyện bạn trao đổi trực tiếp với owner của nó như cách mà bạn tương tác với tôi trong khoá học. Hơn nữa tôi thiết kế cho phù hợp với khả năng của học viên, rất chi tiết và 100% Việt Ngữ.
+
+> Bạn trả lời xem giá học phí đó "đắt" hay "rẻ" ?
+
+**Hỏi: Tôi muốn học nhưng không đủ tiền trả luôn một lúc. Tôi có thể trả góp không?**
+> Tôi tạo khoá dựa trên tinh thần truyền lại kiến thức sau 10 năm đi làm là chính. Nếu bạn có mong muốn và đam mê học thật sự, tôi hoàn toàn tạo điều kiện để bạn trả góp hàng tháng. Đợt đầu bạn chỉ cần đọc số tiền tối thiểu 2 triệu.
+
 **Hỏi: Có yêu cầu đầu vào cho khoá học không ?**
 > Có. Bạn nên có kinh nghiệm về programming. Đặc biệt là với java.
 
