@@ -18,7 +18,7 @@
 
 > Giáo trình và công cụ cũng đc mua lại từ các chuyên gia nước ngoài với giá gấp 6, 7 lần học phí của một học viên. Tổng chi phí để build khoá học quanh quanh  1600 EURO. ( 1800 USD) 
 
-
+[Một trong những chứng từ thanh toán cho sự đầu tư cho khoá học ](https://drive.google.com/file/d/1EACbupHpSreCSF483RKhxt68zEapwDYL/view?usp=sharing)
 
 > Bạn có thể mua trực tiếp khoá học tại đây http://serenitydojo.teachable.com/ nhưng nó sẽ hoàn toàn bằng English và không có chuyện bạn trao đổi trực tiếp với owner của nó như cách mà bạn tương tác với tôi trong khoá học. Bạn chỉ được xem như xem trên youtube. Gần như các video không được thiết kế cho người bắt đầu.
 
