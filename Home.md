@@ -16,7 +16,9 @@
 **Hỏi: Học phí có phải quá đắt không?**
 > Đắt nó sắt ra miếng. Ko phải riêng kiến thức về khoá học Webdriver mà rất nhiều thứ khác trong 10 năm kinh nghiệm đi làm được chia sẻ cho các bạn học viên. 
 
-> Giáo trình và công cụ cũng đc mua lại từ các chuyên gia nước ngoài với giá gấp 6, 7 lần học phí của một học viên. Tổng chi phí chính xác tới thời điểm hiện tại dành cho tìm hiểu là 1745 euro.
+> Giáo trình và công cụ cũng đc mua lại từ các chuyên gia nước ngoài với giá gấp 6, 7 lần học phí của một học viên. Tổng chi phí để build khoá học quanh quanh  1600 EURO. ( 1800 USD) 
+
+
 
 > Bạn có thể mua trực tiếp khoá học tại đây http://serenitydojo.teachable.com/ nhưng nó sẽ hoàn toàn bằng English và không có chuyện bạn trao đổi trực tiếp với owner của nó như cách mà bạn tương tác với tôi trong khoá học. Bạn chỉ được xem như xem trên youtube. Gần như các video không được thiết kế cho người bắt đầu.
 
