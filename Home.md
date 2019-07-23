@@ -11,7 +11,7 @@
 **Hỏi: Có chương trình khuyến mãi hay giảm giá không ?**
 > Chắc chắn không? Để đảm bảo sự công bằng với các thành viên đã đăng ký học trước đây nên sẽ không có bất cứ sự giảm giá hay khuyến mại nào.
 
-> Tuỳ theo tình hình, học phí chỉ có tăng chứ không có giảm. Học phí đã từng điều chỉnh một lần từ 245 USD lên 299 USD. Trước khi tăng sẽ có thông báo trước một tháng.
+> Tuỳ theo tình hình, học phí chỉ có tăng chứ không có giảm. Học phí đã từng điều chỉnh một lần từ 245 USD lên 299 USD. Trước khi tăng sẽ có thông báo trước một tháng trên [fan page](https://www.facebook.com/selenium.vietnam) 
 
 **Hỏi: Học phí có phải quá đắt không?**
 > Đắt nó sắt ra miếng. Tối bán ko phải riêng kiến thức về khoá học Webdriver mà rất nhiều thứ khác trong 10 năm kinh nghiệm đi làm của tôi. 
