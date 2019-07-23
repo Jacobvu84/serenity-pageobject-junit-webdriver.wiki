@@ -23,7 +23,8 @@
 ```
 Để chứng minh rằng khoá học không phải là sự 
 chắp vá hay lắp ghép từ cái cóp nhặt không rõ nguồn gốc trên internet 
-mà được thiết kế một cách có tổ chức, khoa học bởi chuyên gia hàng đầu trên thế giới về lĩnh vực tự động hoá.
+mà được thiết kế một cách có tổ chức, khoa học 
+bởi chuyên gia hàng đầu trên thế giới về lĩnh vực tự động hoá.
 ```
 
 > Bạn có thể mua trực tiếp khoá học tại đây http://serenitydojo.teachable.com/ nhưng nó sẽ hoàn toàn bằng English và không có chuyện bạn trao đổi trực tiếp với owner của nó như cách mà bạn tương tác với tôi trong khoá học. Bạn chỉ được xem như xem trên youtube. Gần như các video không được thiết kế cho người bắt đầu.
