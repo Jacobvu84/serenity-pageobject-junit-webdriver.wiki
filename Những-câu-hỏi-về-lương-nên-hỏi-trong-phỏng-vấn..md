@@ -56,7 +56,7 @@ NẾu bạn thoả thuận lương là NET thì lương bạn nhận được l�
 
 Bạn thấy sự khác biết giữ chữ NET và chữ GROSS chưa. Sự khác nhau càng lớn thì thu nhập của bạn càng cao.
 
-Tuy nhiên một số công ty trả lương NET nhưng phần thuế thu nhập vẫn là bạn phải đóng. Họ chỉ trả tổng gói bảo hiểm xã hổi là 31.5% thôi. Cái này bạn cần hỏi cho kỹ. là gói NET mà công ty trả có bao gồm việc đóng luôn thuế thu nhập cá nhân không. Vì lý thuyết thì NET là khoản cuối cùng mà mình nhận được nên sẽ bao gồm nhưng một số công ty vẫn tách riêng.
+Tuy nhiên một số công ty trả lương NET nhưng phần thuế thu nhập vẫn là bạn phải đóng. Họ chỉ trả tổng gói BHXH là 31.5% thôi. Cái này bạn cần hỏi cho kỹ: Là gói NET mà công ty trả có bao gồm việc đóng luôn thuế thu nhập cá nhân không. Có nơi có, có nơi không. Nên mới có vụ Xiu Thuế, Ro Thuế. Họ phải tự đóng thì phải.
 
 
 Một trường hợp khác là khi thoả thuận được lương NET rồi nhưng khi ký hợp đồng lại chuyển thành lương Gross. Tại sao họ làm như vậy?
