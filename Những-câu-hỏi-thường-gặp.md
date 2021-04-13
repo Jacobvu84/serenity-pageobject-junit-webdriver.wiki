@@ -3,11 +3,8 @@
 ### Các câu hỏi thường gặp
 
 **Hỏi: Học phí cho khoá học là bao nhiêu ?**
-> Khóa cho Mobile : 9.9M 
+> Khóa cho Web (PageObject/Screenplay với junit): 9.9M
 
-> Khóa cho Web (Screenplay-junit): 9.9M USD
-
-> Khóa cho Web (Page Object pattern): 8M
 
 **Hỏi: Có chương trình khuyến mãi hay giảm giá không ?**
 > Chắc chắn không? Để đảm bảo sự công bằng với các thành viên đã đăng ký học trước đây nên sẽ không có bất cứ sự giảm giá hay khuyến mại nào.
